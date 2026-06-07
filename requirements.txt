@@ -1,0 +1,5 @@
+PyQt6==6.6.1
+sqlite3
+python-barcode==0.15.1
+pillow==10.0.0
+reportlab==4.0.7
